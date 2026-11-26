@@ -38,7 +38,10 @@ fi
 systemctl daemon-reload
 systemctl restart ssh || systemctl restart sshd
 
-# 6. Итоговое сообщение
+# 6. Обновление
+sudo apt update && apt upgrade -yqq
+
+# 7. Итоговое сообщение
 echo ""
 echo "✅ Настройка завершена успешно!"
 echo "🔹 Новый порт SSH: $NEW_PORT"
